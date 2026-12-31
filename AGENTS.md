@@ -35,6 +35,7 @@ Inoffizieller Fabric-Port von [`Aton-Kish/your-reputation`](https://github.com/A
 
 ## Wichtige Konventionen & Besonderheiten
 
+- **`AGENTS.md` immer mitpflegen:** Sie ist die geräteübergreifende Erinnerung für dieses Projekt. Bei jeder Änderung an Architektur, Befehlen, Versionen, Branches, Entscheidungen oder Stolperfallen im selben Commit aktualisieren und Veraltetes ersetzen statt nur anzuhängen; keine Secrets oder privaten Daten eintragen. Gepusht wird nur nach Freigabe des Nutzers.
 - **Kein dauerhafter Git-Worktree:** Der Nutzer möchte genau einen Projektordner für beide Branches; für Branch-Arbeit keinen permanenten Worktree anlegen.
 - **Attribution & Support:** MIT-Lizenz; `fabric.mod.json` nennt `OctoMiku01` als Autor und `Aton-Kish` als Contributor. Bugs des 26.x-Ports gehören in dieses Fork-Repo, nicht an Upstream.
 - **Parallele Pflege:** Änderungen immer für beide Branches (`main` und `mc/26.2`) nachziehen; kein Support-Ende für 26.2 ankündigen.
